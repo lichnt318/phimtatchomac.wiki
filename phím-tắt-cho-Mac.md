@@ -1,4 +1,5 @@
 Đầy đủ tất cả các phím tắt máy Mac
+
 Cắt, sao chép, dán và các phím tắt khác
 Command + X: Cắt mục đã chọn và sao chép vào Clipboard.
 Command + C: Sao chép mục đã chọn vào Clipboard. (Có thể sử dụng với các tệp trong Finder).
